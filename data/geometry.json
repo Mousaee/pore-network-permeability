@@ -1,0 +1,46 @@
+{
+  "aps": {
+    "dataset": "APS",
+    "id": "APS-cal-08",
+    "doi": "10.6084/m9.figshare.19602493.v2",
+    "pitch_um": 3.45,
+    "origin_zyx": [
+      64,
+      132,
+      836
+    ],
+    "overview_origin_zx": [
+      0,
+      740
+    ],
+    "slice_index_y": 164,
+    "gas_label": 2,
+    "gas_voxels": 68359,
+    "spanning_voxels": 68358,
+    "mask_sha256": "569d75bd23205fc58b94fba1a46016a888f1f385a58d28b4a55882fddcb6952e",
+    "gray_dtype": "uint8",
+    "gray_slice_sha256": "9f899182fae6010c2a17ffce8781eda08ab0a7af52ed28da8c9bc30284992587"
+  },
+  "drp122": {
+    "dataset": "DRP-122",
+    "id": "1",
+    "doi": "10.17612/P7J08Q",
+    "pitch_um": 28.77,
+    "origin_zyx": [
+      192,
+      55,
+      119
+    ],
+    "overview_origin_zx": [
+      96,
+      23
+    ],
+    "slice_index_y": 87,
+    "gas_label": 0,
+    "gas_voxels": 64564,
+    "spanning_voxels": 64358,
+    "mask_sha256": "850ece8330b7fe7bcbab84a84bf1e392257c86411d1ef3e319ef1ac3a79b82b1",
+    "gray_dtype": "uint16",
+    "gray_slice_sha256": "0f6c7a7bf2c98dd6a5b0fcd1723552759a9c7091df8759d7a93cd051ef46d7ff"
+  }
+}
